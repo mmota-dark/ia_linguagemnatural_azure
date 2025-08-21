@@ -79,7 +79,7 @@ Abaixo algumas imagens sobre como usar este serviço:
 
 ---
 
-**Aqui está o aúdio do teste realizado:** [Ouça o áudio](./audio/What is Azure AI Foundry-1 Minute Overview-Projeto-Audio.mp3)
+**Aqui está o aúdio do teste realizado:** [Acesse o áudio](./audio/What%20is%20Azure%20AI%20Foundry-1%20Minute%20Overview-Projeto-Audio.mp3)
 
 ---
 
